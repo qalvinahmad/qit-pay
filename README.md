@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="qit-pay icon"></p>
 <h1 align="center">qit-pay</h1>
 <p align="center">One payment service for several apps.</p>
 
