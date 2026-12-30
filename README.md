@@ -4,6 +4,18 @@
 
 > A backend service. This page describes it only; there is no public demo.
 
+## Preview
+
+![qit-pay cover](assets/cover.png)
+
+| | |
+|---|---|
+| ![Payment page on a phone](assets/previews/preview-1.png) | ![Admin page](assets/previews/preview-2.png) |
+| ![Search by amount](assets/previews/preview-3.png) | ![Daily recap](assets/previews/preview-4.png) |
+| ![All transactions](assets/previews/preview-5.png) | ![Creating an invoice through the API](assets/previews/preview-6.png) |
+
+Taken from a local test run with made-up invoices and simulated payments.
+
 ## Features
 
 - QRIS, virtual accounts, ShopeePay, PayPal and DOKU Checkout
